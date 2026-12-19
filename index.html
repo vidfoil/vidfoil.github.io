@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VidFoil — AI Video to Notes, Hardcoded Subtitle OCR &amp; Subtitle Tools</title>
+  <meta name="description" content="VidFoil turns videos into structured study notes, accurate transcripts, and translated subtitles using multimodal AI vision to read slides, code, equations, and burned-in subtitles.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vidfoil.github.io/">
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb; --accent: #2563eb; --card: #f9fafb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f172a; --fg: #f8fafc; --muted: #94a3b8; --border: #1e293b; --accent: #60a5fa; --card: #1e293b; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { font-size: 2rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 28px; }
+    .btn { display: inline-block; padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); font-weight: 500; }
+    .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    ul { padding-left: 20px; margin: 0 0 16px; }
+    li { margin: 8px 0; }
+    li span { color: var(--muted); }
+    .inline-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 18px; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>VidFoil</h1>
+    <p>
+      Turn videos into structured study notes, accurate transcripts, and translated subtitles — powered by multimodal AI vision.
+      Unlike audio-only transcription tools, <a href="https://vidfoil.app/">VidFoil</a> combines speech transcription with visual frame understanding to capture slides, code snippets, equations, and burned-in subtitles directly from video frames.
+    </p>
+
+    <div class="hero-links">
+      <a class="btn btn-primary" href="https://vidfoil.app/">Open VidFoil Web App</a>
+      <a class="btn" href="https://chromewebstore.google.com/detail/bpekchfmpfonoipbgbcjhdbbjhhpanpn">Chrome Extension</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/eodkaefnnjaapbeclkgopgjakfnojelf">Microsoft Edge Add-on</a>
+      <a class="btn" href="https://github.com/vidfoil/vidfoil">GitHub</a>
+    </div>
+
+    <h2>Core Web Tools</h2>
+    <ul>
+      <li><a href="https://vidfoil.app/tools/hardcoded-subtitle-extractor/">Hardcoded Subtitle Extractor (OCR)</a> <span>— Extract burned-in / hardcoded subtitles from videos into clean .srt or .vtt files.</span></li>
+      <li><a href="https://vidfoil.app/tools/video-to-transcript/">Video to Transcript</a> <span>— Convert YouTube, Bilibili, Vimeo, Loom, or local videos into readable, timestamped transcripts.</span></li>
+      <li><a href="https://vidfoil.app/tools/ai-subtitle-translator/">AI Subtitle Translator</a> <span>— Translate videos and .srt / .vtt subtitle files with context-aware AI.</span></li>
+    </ul>
+
+    <h2>Free Browser Subtitle Utilities</h2>
+    <ul class="inline-list">
+      <li><a href="https://vidfoil.app/tools/srt-to-vtt/">SRT to VTT Converter</a></li>
+      <li><a href="https://vidfoil.app/tools/vtt-to-srt/">VTT to SRT Converter</a></li>
+      <li><a href="https://vidfoil.app/tools/txt-to-srt/">TXT to SRT Converter</a></li>
+      <li><a href="https://vidfoil.app/tools/srt-to-txt/">SRT to TXT Extractor</a></li>
+      <li><a href="https://vidfoil.app/tools/srt-time-shifter/">SRT Time Shifter</a></li>
+    </ul>
+
+    <h2>Technical Notes &amp; Articles</h2>
+    <ul>
+      <li><a href="https://vidfoil.hashnode.dev/stop-transcribing-code-by-ear-why-video-to-notes-needs-multimodal-vision">Stop Transcribing Code by Ear: Why Video-to-Notes Needs Multimodal Vision</a> <span>(Hashnode)</span></li>
+      <li><a href="https://pfwu-dev.hashnode.dev/why-ffmpeg-open-source-ocr-still-breaks-verbatim-subtitle-extraction-4-failure-modes-tested">Why FFmpeg &amp; Open-Source OCR Still Break Verbatim Subtitle Extraction: 4 Failure Modes Tested</a> <span>(Hashnode)</span></li>
+      <li><a href="https://telegra.ph/Why-Video-to-Notes-Requires-AI-Vision-Solving-Acoustic-Hallucinations-and-Missed-Slides-09-22">Why Video-to-Notes Requires AI Vision: Solving Acoustic Hallucinations and Missed Slides</a> <span>(Telegraph)</span></li>
+    </ul>
+
+    <h2>Featured On &amp; Directory Listings</h2>
+    <ul>
+      <li><a href="https://www.saashub.com/vidfoil-alternatives">SaaSHub — VidFoil</a></li>
+      <li><a href="https://www.uselumen.ai/tool/vidfoil-ai/">UseLumen — VidFoil</a></li>
+      <li><a href="https://freeaidirectories.com/tools/vidfoil-ai">Free AI Directories — VidFoil</a></li>
+      <li><a href="https://www.linkedin.com/posts/freeaidirectories_hardcoded-subtitles-to-transcripts-and-notes-activity-7536589936502951936-56Rq">Free AI Directories Feature (LinkedIn)</a></li>
+      <li><a href="https://www.tinylaunch.com/launch/22664-vidfoil-ai">TinyLaunch — VidFoil</a></li>
+      <li><a href="https://shipyardhq.dev/products/vidfoil-ai">ShipyardHQ — VidFoil</a></li>
+      <li><a href="https://www.rankmyai.com/tools/0ede8ba9-fb48-424d-bbf1-432aea218612/vidfoil-ai">RankMyAI — VidFoil</a></li>
+      <li><a href="https://aitoolboard.com/tools/vidfoil-ai">AI Tool Board — VidFoil</a></li>
+    </ul>
+
+    <footer>
+      Official project hub for <a href="https://vidfoil.app/">vidfoil.app</a>. Feedback &amp; issue reports welcome on <a href="https://github.com/vidfoil/vidfoil">github.com/vidfoil/vidfoil</a>.
+    </footer>
+  </main>
+</body>
+</html>
